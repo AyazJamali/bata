@@ -1,0 +1,70 @@
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        html{
+            height: 200%;
+            min-height: 200%;
+        }
+        .container{
+            column-gap:40px ;
+            margin-left: 80px;
+            margin-top: 100px;
+        }
+        .container{
+            box-shadow: 0px 0px 2px 2px black ;
+             float: left;
+             width: 25%;
+        }
+
+        li{
+            list-style: none;
+        }
+        header{
+            position: fixed;
+            box-shadow: 0px 2px  2px 3px rgb(41, 40, 40);
+              background-color: silver;
+            width: 100vw;
+            height: 50px;
+            display: flex;
+            justify-content:center;
+            align-items: center;
+        }
+        .description{
+            text-align: center;
+        }
+        .price{
+            font-size: 22px;
+            color: gray;
+        }
+        button{
+            width: 100%;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: gray;
+
+        } 
+       .image{
+        height: 350px;
+       }
+       .icon{
+         width: 100px ;
+        position: absolute;
+        left: 30px;
+
+       }
+       footer{
+        position: fixed;
+        left: 0;
+        bottom: 0;
+            box-shadow: 0px 2px  2px 3px rgb(41, 40, 40);
+             background-color: silver;
+            width: 100vw;
+            height: 50px;
+             display: flex;
+            align-items: center;
+            
+       }
